@@ -28,10 +28,10 @@ class MuridResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'murid_nis';
 
-    // 🔽 Label yang muncul di menu dan di halaman table
+    // Label yang muncul di menu dan di halaman table
     protected static ?string $navigationLabel = 'Murid';
 
-    // 🔽 Label yang muncul di header halaman list/detail
+    // Label yang muncul di header halaman list/detail
     protected static ?string $pluralModelLabel = 'Murid';
     protected static ?string $modelLabel = 'Murid';
 
